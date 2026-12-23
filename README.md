@@ -36,44 +36,74 @@ I enjoy building secure REST APIs, designing database-driven applications, imple
 
 I believe in writing clean code, learning continuously, and turning concepts into working projects.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Skills
 
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS" />
+### 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML5 and CSS3" />
 </p>
 
-### Backend Development
+![Core Java](https://img.shields.io/badge/Core%20Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java 8+](https://img.shields.io/badge/Java%208%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Spring, Hibernate and Maven" />
+### ⚙️ Backend Development & Frameworks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Spring, Hibernate and Maven" />
 </p>
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-168BFF?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-168BFF?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### Databases and Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,postman,vscode" alt="MySQL, PostgreSQL, Git, GitHub, Postman and VS Code" />
+### 🗄️ Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" />
 </p>
 
-### Core Computer Science
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Database Design](https://img.shields.io/badge/Database%20Design-123D73?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-168BFF?style=for-the-badge&logo=postgresql&logoColor=white)
 
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Exception Handling
-- Multithreading
-- Database Management and SQL
-- RESTful API design
-- Authentication and Authorization
-- Layered application architecture
+### 🧠 Core Computer Science Concepts
 
----
+![OOP](https://img.shields.io/badge/Object--Oriented%20Programming-123D73?style=for-the-badge)
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-168BFF?style=for-the-badge)
+![Exception Handling](https://img.shields.io/badge/Exception%20Handling-59666C?style=for-the-badge)
+![Multithreading](https://img.shields.io/badge/Multithreading-123D73?style=for-the-badge)
+![REST API Design](https://img.shields.io/badge/REST%20API%20Design-168BFF?style=for-the-badge)
+
+### 🔐 Backend Security
+
+![Spring Security](https://img.shields.io/badge/Authentication%20%26%20Authorization-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Role Based Access](https://img.shields.io/badge/Role--Based%20Access%20Control-123D73?style=for-the-badge)
+
+### 🔧 Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,maven,postman,vscode" alt="Git, GitHub, Maven, Postman and VS Code" />
+</p>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### 📌 Skills at a Glance
+
+- **Languages:** Java, Core Java, Java 8+, JavaScript, HTML5, CSS3
+- **Backend:** Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC
+- **Databases:** MySQL, PostgreSQL, SQL, database design
+- **Concepts:** OOP, DSA, RESTful APIs, exception handling, multithreading
+- **Tools:** Git, GitHub, Maven, Postman
+- **Security:** Authentication, authorization, role-based access control, JWT authentication
 
 ## 🚀 Featured Projects
 
