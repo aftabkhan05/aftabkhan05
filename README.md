@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Backend%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Backend and Full-Stack Developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Backend%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Developer and Java Full-Stack Developer banner" />
 
 ### Building secure backends. Creating meaningful digital experiences.
 
@@ -30,7 +30,7 @@ I enjoy building secure REST APIs, designing database-driven applications, imple
 - ☕ **Primary language:** Java
 - ⚙️ **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate
 - 🗄️ **Databases:** MySQL and PostgreSQL
-- 🌐 **Frontend:** HTML, CSS, JavaScript; expanding my skills in React
+- 🌐 **Frontend:** HTML, CSS, JavaScript, React.
 - 🔐 **Special interests:** REST APIs, JWT authentication, database design, and secure application development
 - 🧠 **Problem solving:** Solved 200+ Data Structures and Algorithms problems on LeetCode
 - 🚀 **Career goal:** To contribute to engineering teams building reliable, scalable software
@@ -132,17 +132,7 @@ A frontend e-commerce website showcasing web page design, product presentation, 
 - Includes product-oriented website layouts and visual assets.
 - Demonstrates frontend development fundamentals.
 
-**Live Demo:** [Visit Website](https://e-commerce-website-rho-ten.vercel.app/)
-
-### 5. Personal Portfolio
-
-[![Repository](https://img.shields.io/badge/View%20Repository-Portfolio-168BFF?style=for-the-badge&logo=github)](https://github.com/aftabkhan05/Portfolio)
-
-A personal portfolio website showcasing my developer profile and web development work.
-
-**Live Demo:** [Visit Portfolio](https://portfolio-orpin-theta-80.vercel.app/)
-
-### 6. Restaurant Website
+### 5. Restaurant Website
 
 [![Repository](https://img.shields.io/badge/View%20Repository-Restaurant%20Website-168BFF?style=for-the-badge&logo=github)](https://github.com/aftabkhan05/restaurant_.website-)
 
