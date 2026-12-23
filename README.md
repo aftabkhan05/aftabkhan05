@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Backend%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Developer and Java Full-Stack Developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Developer%20%7C%20JavaFull-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Developer and Java Full-Stack Developer banner" />
 
 ### Building secure backends. Creating meaningful digital experiences.
 
@@ -160,10 +160,6 @@ A restaurant-themed frontend project demonstrating web page layout, visual prese
 - Solved **200+ Data Structures and Algorithms problems on LeetCode**.
 - Practicing problem-solving techniques and algorithmic thinking.
 - Strengthening Java fundamentals, OOP, collections, and core programming concepts.
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-
-*Replace the LeetCode link above with your personal LeetCode profile URL when available.*
 
 ---
 
