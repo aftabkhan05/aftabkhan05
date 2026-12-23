@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Developer%20%7C%20Java Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Developer and Java Full-Stack Developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,50:123D73,100:168BFF&text=Aftab%20Alam%20Khan&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Java%20Developer%20%7C%20Java FullStack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aftab Alam Khan — Java Developer and Java Full-Stack Developer banner" />
 
 ### Building secure backends. Creating meaningful digital experiences.
 
