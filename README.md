@@ -22,12 +22,12 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Aftab Alam Khan**, a Computer Science and Engineering graduate with a strong interest in Java backend development and full-stack software engineering.
+Hi, I'm **Aftab Alam Khan**, a Computer Science and Engineering graduate with a strong interest in Java backend development and Java full-stack software engineering.
 
 I enjoy building secure REST APIs, designing database-driven applications, implementing authentication systems, and developing practical solutions to real-world problems.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (2022–2026)
-- ☕ **Primary language:** Java
+- ☕ **Primary language:** Java , Python 
 - ⚙️ **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate
 - 🗄️ **Databases:** MySQL and PostgreSQL
 - 🌐 **Frontend:** HTML, CSS, JavaScript, React.
