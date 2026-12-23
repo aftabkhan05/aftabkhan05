@@ -14,7 +14,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-aftabkhan05-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aftabkhan05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aftab-alam-khan-10a76a222)
 [![Email](https://img.shields.io/badge/Email-Contact-168BFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aftabalamk056@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-123D73?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-orpin-theta-80.vercel.app/)
 
 </div>
 
